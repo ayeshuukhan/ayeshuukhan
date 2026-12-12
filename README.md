@@ -3,5 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="./game.svg" alt="Pac-Man eats every dot on the board while four ghosts chase him" width="100%" />
+  <img src="./game.svg" alt="Pac-Man eats every dot on the board while two ghosts chase him" width="100%" />
 </p>
+
