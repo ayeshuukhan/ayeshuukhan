@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="./maze.svg" alt="Pac-Man eats every dot on the board while two ghosts chase him" width="100%" />
+  <img src="./arcade.svg" alt="Pac-Man clears the maze while two ghosts hunt him and never catch him" width="100%" />
 </p>
+
 
 
